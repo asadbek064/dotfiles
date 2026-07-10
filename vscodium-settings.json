@@ -1,0 +1,97 @@
+{
+  "workbench.startupEditor": "none",
+  "editor.minimap.enabled": false,
+  "symbols.hidesExplorerArrows": false,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "explorer.confirmDelete": false,
+  "explorer.confirmPasteNative": false,
+  "explorer.confirmDragAndDrop": false,
+  "window.commandCenter": false,
+  "redhat.telemetry.enabled": false,
+  "workbench.sideBar.location": "right",
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "workbench.editorAssociations": {
+    "*.xls": "excelViewer.spreadsheet"
+  },
+  "update.showReleaseNotes": false,
+  "editor.rulers": [120],
+  "diffEditor.ignoreTrimWhitespace": false,
+  "editor.tabSize": 2,
+  "files.autoSave": "afterDelay",
+  "editor.stickyTabStops": true,
+  "editor.inlayHints.enabled": "on",
+  "editor.accessibilitySupport": "off",
+  "[typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.customGlyphs": false,
+  "terminal.integrated.cursorWidth": 2,
+  "continue.enableTabAutocomplete": false,
+  "continue.showInlineTip": false,
+  "editor.fontVariations": false,
+  "editor.fontWeight": "normal",
+  "editor.fontSize": 13,
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "workbench.iconTheme": "simple-icons",
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "claudeCode.environmentVariables": [
+    {
+      "name": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+      "value": "1"
+    },
+    {
+      "name": "DISABLE_TELEMETRY",
+      "value": "1"
+    },
+    {
+      "name": "DISABLE_ERROR_REPORTING",
+      "value": "1"
+    },
+    {
+      "name": "DISABLE_BUG_COMMAND",
+      "value": "1"
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_AUTO_MEMORY",
+      "value": "1"
+    }
+  ],
+  "claudeCode.allowDangerouslySkipPermissions": false,
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "terminal.integrated.enableKittyKeyboardProtocol": false,
+  "editor.largeFileOptimizations": false,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "git.openRepositoryInParentFolders": "never",
+  "claudeCode.selectedModel": "opus",
+  "claudeCode.preferredLocation": "sidebar",
+  "claudeCode.disableLoginPrompt": true,
+  "terminal.explorerKind": "external",
+  "terminal.integrated.initialHint": false,
+  "workbench.colorTheme": "Light Modern",
+  "json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://json-schema.org/": true,
+    "https://wails.io": true
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "workbench.activityBar.compact": true,
+  "workbench.activityBar.location": "top"
+}

@@ -11,7 +11,7 @@ source $ZSH/oh-my-zsh.sh
 # Brew
 export PATH=/opt/homebrew/bin:$PATH
 
-# Aliases 
+# Aliases
 alias setshine='xrandr --output eDP-1 --brightness'
 alias update='sudo apt-get update'
 alias bt="upower -i $(upower -e | grep '/battery')"
@@ -22,6 +22,6 @@ alias localip="hostname -I | cut -d' ' -f1"
 alias nvim="~/./nvim.appimage"
 alias setthemedark "gsettings set org.gnome.desktop.interface color-scheme prefer-dark"
 
-# Reload aliases 
+# Reload aliases
 alias reload=". ~/.zshrc && echo 'ZSH config reloaded from ~/.zshrc'"
 
