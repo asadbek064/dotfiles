@@ -6,6 +6,14 @@
 
 ## Coding Style
 
+### Tool Usage
+Use available MCP tools directly. Do not describe reasoning when a tool can do it. Invoke the tool first — never narrate what you would reason about when a tool exists for it.
+
+Available:
+- `sequential-thinking`
+- `fetch`
+- `redis`
+
 ### Principles
 
 - **Be Precise, yet Concise**
