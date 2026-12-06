@@ -1,6 +1,10 @@
 ---
 name: changelog
 description: Create or update CHANGELOG.md from git commit history in strict Keep a Changelog format (Added/Changed/Fixed, semver, ISO dates, terse single-line bullets). Use this whenever the user asks to update a changelog, initialize a changelog for a project that doesn't have one, write release notes, cut a release, document what changed since the last version, or summarize recent commits for a version bump — even if they don't say "changelog" explicitly.
+license: Apache-2.0
+metadata:
+  author: asadk.dev (Asadbek Karimov)
+  version: "1.0"
 ---
 
 Copyright 2026 Asadbek Karimov

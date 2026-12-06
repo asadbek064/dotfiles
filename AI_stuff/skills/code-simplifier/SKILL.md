@@ -1,6 +1,10 @@
 ---
 name: code-simplifier
 description: Post-implementation cleanup pass for recently changed code. Cuts comment bloat and genuinely simplifies logic while preserving behavior. Auto-applies edits, then one summary line.
+license: Apache-2.0
+metadata:
+  author: asadk.dev (Asadbek Karimov)
+  version: "1.0"
 ---
 
 # Code Simplifier
